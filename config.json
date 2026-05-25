@@ -1,0 +1,15 @@
+{
+  "building": {
+    "totalFloors": 10,
+    "numberOfElevators": 3,
+    "minFloor": 1,
+    "startFloor": 1
+  },
+  "elevatorConstraints": {
+    "maxCapacity": 10,
+    "maxWeightLbs": 2500,
+    "doorOpenDurationTicks": 2,
+    "travelTimePerFloorTicks": 1
+  },
+  "dispatchStrategy": "nearest"
+}

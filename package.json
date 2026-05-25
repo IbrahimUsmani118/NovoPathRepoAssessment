@@ -1,0 +1,22 @@
+{
+  "name": "elevator-simulator",
+  "version": "1.0.0",
+  "description": "NovoPath assessment — high-rise elevator simulator for architect design reviews",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "demo:highrise": "node src/demo.js --config config.highrise.json",
+    "test": "jest",
+    "test:watch": "jest --watch"
+  },
+  "keywords": ["elevator", "simulation", "novopath", "high-rise"],
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/IbrahimUsmani118/NovoPathRepoAssessment.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
